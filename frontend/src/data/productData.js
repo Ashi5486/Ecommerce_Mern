@@ -1,0 +1,207 @@
+const productsData = [
+  // 📱 Smartphones
+  {
+    id: 1,
+    title: 'Samsung Galaxy S23 5G (256GB)',
+    category: 'Electronics',
+    brand: 'Samsung',
+    image: 'https://m.media-amazon.com/images/I/61L1ItFgFHL._SX679_.jpg',
+    price: 74999,
+    originalPrice: 79999,
+    rating: 4.5,
+    reviews: 1243,
+    discount: 6,
+    createdAt: '2024-12-01',
+    sales: 450,
+    stock: 32,
+    warranty: '1 Year'
+  },
+  {
+    id: 2,
+    title: 'Apple iPhone 14 (128GB)',
+    category: 'Electronics',
+    brand: 'Apple',
+    image: 'https://m.media-amazon.com/images/I/61bK6PMOC3L._SX679_.jpg',
+    price: 65999,
+    originalPrice: 69999,
+    rating: 4.6,
+    reviews: 3210,
+    discount: 5,
+    createdAt: '2024-11-15',
+    sales: 780,
+    stock: 18,
+    warranty: '1 Year'
+  },
+  {
+    id: 3,
+    title: 'OnePlus Nord CE 3 Lite 5G',
+    category: 'Electronics',
+    brand: 'OnePlus',
+    image: 'https://m.media-amazon.com/images/I/61QRgOgBx0L._SX679_.jpg',
+    price: 19999,
+    originalPrice: 22999,
+    rating: 4.3,
+    reviews: 1890,
+    discount: 13,
+    createdAt: '2024-10-22',
+    sales: 620,
+    stock: 54,
+    warranty: '1 Year'
+  },
+
+  // 💻 Laptops
+  {
+    id: 4,
+    title: 'HP Pavilion i5 12th Gen Laptop',
+    category: 'Electronics',
+    brand: 'HP',
+    image: 'https://m.media-amazon.com/images/I/71vFKBpKakL._SX679_.jpg',
+    price: 67999,
+    originalPrice: 74999,
+    rating: 4.3,
+    reviews: 892,
+    discount: 9,
+    createdAt: '2024-10-20',
+    sales: 290,
+    stock: 15,
+    warranty: '1 Year'
+  },
+  {
+    id: 5,
+    title: 'Dell Inspiron 15 Ryzen 5 Laptop',
+    category: 'Electronics',
+    brand: 'Dell',
+    image: 'https://m.media-amazon.com/images/I/61fDHkQ6MqL._SX679_.jpg',
+    price: 58999,
+    originalPrice: 64999,
+    rating: 4.2,
+    reviews: 640,
+    discount: 9,
+    createdAt: '2024-09-18',
+    sales: 310,
+    stock: 22,
+    warranty: '1 Year'
+  },
+
+  // 🎧 Audio
+  {
+    id: 6,
+    title: 'boAt Rockerz 450 Bluetooth Headphones',
+    category: 'Electronics',
+    brand: 'boAt',
+    image: 'https://m.media-amazon.com/images/I/61u1VALn6JL._SX679_.jpg',
+    price: 1499,
+    originalPrice: 3999,
+    rating: 4.1,
+    reviews: 15420,
+    discount: 63,
+    createdAt: '2024-08-10',
+    sales: 3200,
+    stock: 120,
+    warranty: '1 Year'
+  },
+  {
+    id: 7,
+    title: 'Sony WH-1000XM5 Noise Cancelling Headphones',
+    category: 'Electronics',
+    brand: 'Sony',
+    image: 'https://m.media-amazon.com/images/I/61oqO1AMbdL._AC_UY327_FMwebp_QL65_.jpg',
+    price: 29999,
+    originalPrice: 34999,
+    rating: 4.7,
+    reviews: 980,
+    discount: 14,
+    createdAt: '2024-07-05',
+    sales: 410,
+    stock: 12,
+    warranty: '1 Year'
+  },
+
+  // ⌚ Wearables
+  {
+    id: 8,
+    title: 'Apple Watch Series 8',
+    category: 'Electronics',
+    brand: 'Apple',
+    image: 'https://m.media-amazon.com/images/I/71XKAnxCsLL._SX679_.jpg',
+    price: 41999,
+    originalPrice: 45999,
+    rating: 4.6,
+    reviews: 1120,
+    discount: 9,
+    createdAt: '2024-06-14',
+    sales: 380,
+    stock: 20,
+    warranty: '1 Year'
+  },
+  {
+    id: 9,
+    title: 'Samsung Galaxy Watch 4',
+    category: 'Electronics',
+    brand: 'Samsung',
+    image: 'https://m.media-amazon.com/images/I/61Y87yVQ8fL._AC_UY327_FMwebp_QL65_.jpg',
+    price: 10999,
+    originalPrice: 17999,
+    rating: 4.4,
+    reviews: 2740,
+    discount: 39,
+    createdAt: '2024-05-10',
+    sales: 950,
+    stock: 45,
+    warranty: '1 Year'
+  },
+
+  // 📺 Televisions
+  {
+    id: 10,
+    title: 'LG 55-inch 4K UHD Smart LED TV',
+    category: 'Electronics',
+    brand: 'LG',
+    image: 'https://m.media-amazon.com/images/I/81eJWtsCRkL._AC_UY327_FMwebp_QL65_.jpg',
+    price: 48999,
+    originalPrice: 59999,
+    rating: 4.5,
+    reviews: 1320,
+    discount: 18,
+    createdAt: '2024-04-01',
+    sales: 210,
+    stock: 10,
+    warranty: '2 Years'
+  },
+
+  // 🔌 Accessories
+  {
+    id: 11,
+    title: 'SanDisk 1TB Portable SSD',
+    category: 'Electronics',
+    brand: 'SanDisk',
+    image: 'https://m.media-amazon.com/images/I/71pPw9OAZ7L._AC_UY327_FMwebp_QL65_.jpg',
+    price: 8999,
+    originalPrice: 11999,
+    rating: 4.6,
+    reviews: 5400,
+    discount: 25,
+    createdAt: '2024-03-15',
+    sales: 870,
+    stock: 60,
+    warranty: '3 Years'
+  },
+  {
+    id: 12,
+    title: 'Mi 20000mAh Power Bank',
+    category: 'Electronics',
+    brand: 'Xiaomi',
+    image: 'https://m.media-amazon.com/images/I/71lVwl3q-kL._SX679_.jpg',
+    price: 1999,
+    originalPrice: 2499,
+    rating: 4.3,
+    reviews: 8700,
+    discount: 20,
+    createdAt: '2024-02-20',
+    sales: 2400,
+    stock: 150,
+    warranty: '6 Months'
+  }
+]
+
+export default productsData
